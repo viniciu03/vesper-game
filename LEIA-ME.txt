@@ -1,0 +1,97 @@
+VESPER - escape room no campus da UNIARA
+========================================
+
+Obrigado por testar. São 5 a 10 minutos.
+
+
+COMO JOGAR (o jeito fácil)
+--------------------------
+  Abra a pasta e clique duas vezes em VESPER.exe. Não precisa
+  instalar nada, nem Python.
+
+  Na primeira vez o Windows pode mostrar uma tela azul dizendo
+  "O Windows protegeu o computador". Isso acontece com todo
+  executável sem assinatura digital paga, que custa caro para um
+  trabalho de faculdade. Clique em "Mais informações" e depois em
+  "Executar assim mesmo".
+
+  A primeira abertura demora uns segundos a mais que as seguintes.
+
+
+NO MAC OU NO LINUX
+------------------
+  O .exe só roda no Windows. O código está nesta mesma pasta e serve
+  nos três sistemas:
+
+      pip install -r requirements.txt
+      python main.py
+
+  Precisa de Python 3.10 ou mais novo.
+
+
+CONTROLES
+---------
+  clique          interagir / avançar as falas
+  1 a 5           escolher o cenário no menu
+  TAB (segurar)   revelar tudo que é clicável na sala
+  J               pistas já recolhidas
+  ESC             pausa
+  F11             tela cheia
+  F12             captura de tela
+  CTRL+M          mudo
+
+
+O QUE É ISTO
+------------
+  Você dormiu estudando e acordou depois do fechamento. O prédio
+  está abandonado há anos e o sistema de encerramento noturno ainda
+  funciona - e não abre porta nenhuma até você provar que estuda
+  aqui.
+
+  São 5 cenários para escolher no menu e 3 fases por partida: a sala
+  que você escolher, o corredor e a saída. Vale jogar de novo
+  escolhendo outro cenário - a sala muda, o corredor e a saída não.
+
+  As fotos são do campus, tratadas com IA para parecerem abandonadas.
+
+
+O QUE EU PRECISO SABER
+----------------------
+  1. Você entendeu o que tinha que fazer, sem alguém do lado
+     explicando?
+  2. Travou em algum enigma? Qual, e por quanto tempo?
+  3. Você percebeu que os objetos da sala davam as pistas da charada?
+  4. Achou as coisas clicáveis, ou ficou clicando no vazio?
+  5. Algum enigma pareceu fácil ou difícil demais para a nota que o
+     jogo deu no fim ("TRIVIAL", "MODERADO", "SEVERO", "PESADELO")?
+  6. Quanto tempo levou? Cansou em algum ponto?
+  7. Deu algum erro, travamento ou lentidão? Em que parte?
+
+  Se travar de vez, aperte ESC > ABANDONAR A SESSÃO e comece de novo.
+
+
+O QUE TEM AQUI DENTRO
+---------------------
+  Se você só quer jogar, precisa de UM arquivo: VESPER.exe. O resto
+  é o projeto, para quem quiser olhar.
+
+  VESPER.exe         o jogo, para Windows
+
+  assets/            as fotos do campus e as fontes. O jogo procura
+                     aqui antes de usar o que está embutido no .exe,
+                     então dá para trocar uma foto sem reempacotar.
+
+  main.py            ponto de entrada da versão em Python
+  requirements.txt   a única dependência (pygame)
+  vesper/            o jogo em si: cenas, enigmas, efeitos, conteúdo
+  tools/             testes, empacotamento, gerador do dossiê
+
+  README.md          como o jogo é feito e por onde ler o código
+  DOSSIE.md          o que é clicável em cada foto -- e o GABARITO
+
+  saves/             aparece depois da primeira partida. Apagar essa
+                     pasta zera o progresso.
+
+
+  ATENÇÃO: o DOSSIE.md tem todas as respostas. Não abra antes de
+  jogar, ou perde a graça.

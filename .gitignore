@@ -1,0 +1,32 @@
+# Dados locais do jogo
+/saves/
+/capturas/
+
+# Segredos e credenciais locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Builds e executaveis gerados
+/build/
+/dist/
+/*.exe
+*.spec
+
+# Arquivos temporarios do sistema/editor
+.DS_Store
+Thumbs.db
+*.log
