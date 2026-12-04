@@ -23,7 +23,6 @@ venv/
 # Builds e executaveis gerados
 /build/
 /dist/
-/*.exe
 *.spec
 
 # Arquivos temporarios do sistema/editor
